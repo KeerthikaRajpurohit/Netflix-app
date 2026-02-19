@@ -1,0 +1,378 @@
+/* ============================================
+   Netflix-Style Web App - Styles
+   ============================================ */
+
+/* CSS Variables for easy theming */
+:root {
+    --netflix-red: #e50914;
+    --netflix-red-hover: #f40612;
+    --bg-dark: #141414;
+    --bg-darker: #0d0d0d;
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+    --input-bg: #333333;
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    min-height: 100vh;
+}
+
+/* ============================================
+   AUTH PAGE (Login & Register)
+   ============================================ */
+.auth-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.auth-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
+                url('https://assets.nflxext.com/ffe/siteui/vlv3/8f12b4f0-a894-4d5b-9c36-5ba391c63fbe/eb83f57d-1e0f-4cc6-be07-f2c8f2f4a4c4/US-en-20230320-popsignuptwoweeks-perspective_alpha_website_large.jpg') center/cover;
+    z-index: -1;
+}
+
+.auth-header {
+    width: 100%;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--netflix-red);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.auth-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.auth-form-section {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 60px;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-form-section.hidden {
+    display: none;
+}
+
+.auth-form-section h1 {
+    font-size: 2rem;
+    margin-bottom: 28px;
+    font-weight: 500;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 16px 20px;
+    background: var(--input-bg);
+    border: none;
+    border-radius: 4px;
+    color: var(--text-white);
+    font-size: 1rem;
+}
+
+.form-group input::placeholder {
+    color: var(--text-gray);
+}
+
+.form-group input:focus {
+    outline: none;
+    background: #444;
+}
+
+.error-message {
+    color: var(--netflix-red);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    min-height: 20px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    background: var(--netflix-red);
+    border: none;
+    border-radius: 4px;
+    color: var(--text-white);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: var(--netflix-red-hover);
+}
+
+.auth-switch {
+    margin-top: 16px;
+    color: var(--text-gray);
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: var(--text-white);
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 1rem;
+}
+
+.link-btn:hover {
+    color: var(--netflix-red);
+}
+
+/* ============================================
+   BROWSE PAGE
+   ============================================ */
+.browse-page {
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    margin-left: 40px;
+}
+
+.nav-links a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--text-white);
+    font-weight: 600;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.username-display {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+.btn-signout {
+    background: var(--netflix-red);
+    color: var(--text-white);
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-signout:hover {
+    background: var(--netflix-red-hover);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 70vh;
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 50px 100px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), var(--bg-dark)),
+                url('https://image.tmdb.org/t/p/original/9yBVqNruk6Ykrwc32qrK2TIE5xw.jpg') center/cover;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    color: var(--text-gray);
+}
+
+.hero-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 150px;
+    background: linear-gradient(to top, var(--bg-dark), transparent);
+}
+
+/* Content Section */
+.content {
+    padding: 0 50px 80px;
+    margin-top: -50px;
+}
+
+.movie-row {
+    margin-bottom: 40px;
+}
+
+.row-title {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+}
+
+.posters-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 0;
+}
+
+.posters-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.posters-container::-webkit-scrollbar-track {
+    background: var(--bg-darker);
+}
+
+.posters-container::-webkit-scrollbar-thumb {
+    background: var(--netflix-red);
+    border-radius: 4px;
+}
+
+.posters-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: nowrap;
+}
+
+/* Movie Poster Card */
+.poster-card {
+    flex: 0 0 200px;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.poster-card:hover {
+    transform: scale(1.05);
+}
+
+.poster-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.poster-placeholder {
+    width: 200px;
+    height: 300px;
+    background: var(--input-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.poster-card h3 {
+    padding: 10px 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.loading {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+@media (max-width: 768px) {
+    .auth-header,
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .auth-form-section {
+        padding: 40px 30px;
+    }
+
+    .hero {
+        padding: 0 20px 80px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .content {
+        padding: 0 20px 60px;
+    }
+
+    .poster-card {
+        flex: 0 0 150px;
+    }
+
+    .poster-card img,
+    .poster-placeholder {
+        height: 225px;
+    }
+
+    .poster-placeholder {
+        width: 150px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}

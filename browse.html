@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Browse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="browse-page">
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="browse.html" class="logo">NETFLIX</a>
+        <nav class="nav-links">
+            <a href="browse.html" class="active">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">My List</a>
+        </nav>
+        <div class="nav-right">
+            <span class="username-display" id="username-display"></span>
+            <a href="index.html" class="btn-signout">Sign Out</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome back!</h1>
+            <p>Discover movies and shows you'll love.</p>
+        </div>
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- Movies Section -->
+    <main class="content">
+        <section class="movie-row">
+            <h2 class="row-title">Blockbusters</h2>
+            <div class="posters-container">
+                <div id="movie-posters" class="posters-row">
+                    <!-- Posters loaded by JavaScript -->
+                    <p class="loading" id="loading-text">Loading movies...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="movie-row">
+            <h2 class="row-title">More to Explore</h2>
+            <div class="posters-container">
+                <div id="movie-posters-2" class="posters-row">
+                    <!-- Posters loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

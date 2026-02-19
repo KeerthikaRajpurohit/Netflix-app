@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Sign In</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <!-- Background overlay -->
+    <div class="auth-backdrop"></div>
+
+    <header class="auth-header">
+        <a href="index.html" class="logo">NETFLIX</a>
+    </header>
+
+    <main class="auth-container">
+        <!-- Login Form -->
+        <section id="login-section" class="auth-form-section">
+            <h1>Sign In</h1>
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <input type="text" id="login-username" placeholder="Username" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="Password" required autocomplete="current-password">
+                </div>
+                <p id="login-error" class="error-message"></p>
+                <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+            <p class="auth-switch">
+                New to Netflix? <button type="button" class="link-btn" id="show-register">Sign up now</button>
+            </p>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="register-section" class="auth-form-section hidden">
+            <h1>Sign Up</h1>
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <input type="text" id="register-username" placeholder="Username" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="register-email" placeholder="Email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="register-password" placeholder="Password" required autocomplete="new-password">
+                </div>
+                <p id="register-error" class="error-message"></p>
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+            <p class="auth-switch">
+                Already have an account? <button type="button" class="link-btn" id="show-login">Sign in</button>
+            </p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
